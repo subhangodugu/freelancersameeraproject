@@ -1,0 +1,174 @@
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.05);
+    z-index: 100;
+    transition: background-color 0.3s ease;
+}
+
+/* ---------------- FREELANCER THEME ---------------- */
+.theme-freelancer .sidebar {
+    background-color: #0B0B0B;
+    color: white;
+}
+
+.theme-freelancer .sidebar-header h2 {
+    color: #FFC700;
+}
+
+.theme-freelancer .role-badge {
+    background-color: rgba(255, 199, 0, 0.15);
+    color: #FFC700;
+}
+
+.theme-freelancer .nav-item {
+    color: #a0a0a0;
+}
+
+.theme-freelancer .nav-item:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.theme-freelancer .nav-item.active {
+    color: #0B0B0B;
+    background-color: #FFC700;
+    font-weight: 600;
+}
+
+/* ---------------- RECRUITER THEME ---------------- */
+.theme-recruiter .sidebar {
+    background-color: #0F172A;
+    /* Deep Navy Slate */
+    color: #F8FAFC;
+}
+
+.theme-recruiter .sidebar-header h2 {
+    color: #38BDF8;
+    /* Sky Blue */
+}
+
+.theme-recruiter .role-badge {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38BDF8;
+}
+
+.theme-recruiter .nav-item {
+    color: #94A3B8;
+}
+
+.theme-recruiter .nav-item:hover {
+    color: #F8FAFC;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.theme-recruiter .nav-item.active {
+    color: #FFFFFF;
+    background-color: #2563EB;
+    /* Royal Blue */
+    font-weight: 600;
+}
+
+/* ---------------- COMMON SIDEBAR STYLES ---------------- */
+.sidebar-header {
+    padding: 30px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header h2 {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.role-badge {
+    padding: 4px 10px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-icon {
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.sidebar-footer {
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ff6b6b;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: rgba(255, 107, 107, 0.1);
+    border-color: #ff6b6b;
+}
+
+.dashboard-main {
+    flex: 1;
+    margin-left: 260px;
+    /* Same as sidebar width */
+    padding: 40px;
+    overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .dashboard-main {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
